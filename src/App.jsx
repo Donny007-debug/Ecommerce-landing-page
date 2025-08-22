@@ -1,13 +1,21 @@
-import React from 'react';
+import { Box } from "@mui/material";
 import Banner from './assets/components/Banner';
 import ProductList from './assets/components/ProductList'
 
 function App() {
   return (
-    <div>
+    <Box
+      sx={{
+        minHeight: "100vh",
+        width: "100vw", 
+        overflowX: "hidden",
+        bgcolor: "background.default",
+        color: "text.primary",
+      }}
+    >
       <Banner />
       <ProductList />
-    </div>
+    </Box>
   )
 }
 

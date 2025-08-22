@@ -1,5 +1,3 @@
-// src/components/Banner.jsx
-import React from 'react';
 import { Box, Typography, Button, Container, Grid } from '@mui/material';
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import { motion } from 'framer-motion';
@@ -7,7 +5,6 @@ import { motion } from 'framer-motion';
 const Banner = () => {
   return (
     <Box sx={{ bgcolor: 'background.paper', py: 10 }}>
-      <Container maxWidth={false}>
         <Grid container spacing={4} alignItems="center">
           {/* Text */}
           <Grid item xs={12} md={6}>
@@ -33,7 +30,6 @@ const Banner = () => {
             </motion.div>
           </Grid>
 
-          {/* Image */}
           <Grid item xs={12} md={6}>
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
@@ -49,7 +45,6 @@ const Banner = () => {
             </motion.div>
           </Grid>
         </Grid>
-      </Container>
     </Box>
   );
 };

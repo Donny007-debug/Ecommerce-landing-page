@@ -1,5 +1,4 @@
-// src/components/ProductList.jsx
-import React from 'react';
+
 import { Box, Typography, Grid, Card, CardContent, CardMedia, Button } from '@mui/material';
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 
@@ -26,6 +25,18 @@ const products = [
     id: 4,
     name: 'Classic Kicks',
     price: '$99',
+    image: 'https://unsplash.com/photos/unpaired-red-nike-sneaker-164_6wVEHfI',
+  },
+  {
+    id: 5,
+    name: 'Urban Walkers',
+    price: '$89',
+    image: 'https://via.placeholder.com/300x200',
+  },
+  {
+    id: 6,
+    name: 'Urban Walkers',
+    price: '$89',
     image: 'https://via.placeholder.com/300x200',
   },
 ];
